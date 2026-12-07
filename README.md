@@ -11,6 +11,6 @@ The test is pretty fun and i quite enjoy the final result.
 
 - all level is automatically generated
 - you can increase the difficulty by adding more piece type
-- the shaders are custom so feel free to use it in your project :)
+- the shaders are custom so feel free to use it in your project :) 
 
 ![Alt Text](https://i.imgur.com/YjoWvsP.gif)
